@@ -1,0 +1,20 @@
+.xtnav{
+    animation: sc-trans;
+    animation-timeline: scroll(y);
+    transition: 1s ease;
+
+}
+@keyframes sc-trans{
+    0%{
+        background-color: ;
+    }
+    .01%{
+        background-color: #333333;
+    }
+    100%{
+        background-color: #333333;
+    }
+}
+.person{
+    display: none;
+}
